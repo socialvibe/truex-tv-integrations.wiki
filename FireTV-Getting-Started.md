@@ -1,0 +1,70 @@
+## Fire TV & Android TV Renderer - Getting Started
+
+The first step is to fetch the latest version of the TruexAdRenderer. The easiest way to add the TruexAdRenderer is via Maven. The renderer will be maintained and distributed on Github.
+
+
+### Adding the Renderer
+
+In your app's `build.gradle`:
+
+1. Under `repositories`, add a new maven entry with the url: <https://raw.github.com/socialvibe/truex-tv-integrations/android>
+2. Under `dependencies`, add `compile 'com.truex:TruexAdRenderer-tv:2.0.0'`
+
+
+#### Example app's build.gradle
+
+```
+apply plugin: 'com.android.application'
+
+android {
+    compileSdkVersion 25
+    buildToolsVersion "23.0.3"
+    defaultConfig {
+        applicationId "com.example.demoapp"
+        minSdkVersion 17
+        targetSdkVersion 25
+        versionCode 1
+        versionName "1.0"
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+
+repositories {
+    maven {
+        url "https://raw.github.com/socialvibe/truex-tv-integrations/android"
+    }
+}
+
+dependencies {
+    compile fileTree(include: ['*.jar'], dir: 'libs')
+    compile 'com.android.support:appcompat-v7:25.1.0'
+    compile 'com.truex:TruexAdRenderer-tv:2.0.0'
+}
+```
+
+* * *
+
+## Next Steps
+
+
+### Integration Example
+
+Here is [an example][example] of an android activity that uses the TruexAdRenderer.
+
+
+### API Documentation
+
+The [API Doc][api] outlines all of the publicly accessible methods on the renderer. For more detail on when certain methods should be called, please refer to the *TruexAdRenderer* documentation created by Jonathan Cole.
+
+
+[example]: https://github.com/socialvibe/truex-tv-integrations/wiki/FireTV-Integration-Example
+[api]: https://github.com/socialvibe/truex-tv-integrations/wiki/FireTV-API
+
+
+
+
