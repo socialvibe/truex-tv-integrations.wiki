@@ -54,16 +54,14 @@ dependencies {
 
 ### Integration Example
 
-Here is [an example][example] of an android activity that uses the TruexAdRenderer.
+Here is [an example][sheppard] of a minimal android application that uses the TruexAdRenderer.
 
+### Integration Documentation
 
-### API Documentation
+The [TruexAdRenderer documentation][docs] outlines how to use the TruexAdRenderer. Included within the documentation is a description of the public API for the TruexAdRenderer as well as a description of the event flow.
 
-The [API Doc][api] outlines all of the publicly accessible methods on the renderer. For more detail on when certain methods should be called, please refer to the *TruexAdRenderer* documentation created by Jonathan Cole.
-
-
-[example]: https://github.com/socialvibe/truex-tv-integrations/wiki/FireTV-Integration-Example
-[api]: https://github.com/socialvibe/truex-tv-integrations/wiki/FireTV-API
+[sheppard]: https://github.com/socialvibe/sheppard
+[docs]: https://github.com/socialvibe/truex-androidtv-integrations/blob/master/DOCS.md
 
 
 
