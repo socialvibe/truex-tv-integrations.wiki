@@ -61,7 +61,7 @@ Here is [an example][sheppard] of a minimal android application that uses the Tr
 The [TruexAdRenderer documentation][docs] outlines how to use the TruexAdRenderer. Included within the documentation is a description of the public API for the TruexAdRenderer as well as a description of the event flow.
 
 [sheppard]: https://github.com/socialvibe/sheppard
-[docs]: https://github.com/socialvibe/truex-androidtv-integrations/blob/master/DOCS.md
+[docs]: https://github.com/socialvibe/truex-androidtv-integrations/blob/develop/DOCS.md
 
 
 
