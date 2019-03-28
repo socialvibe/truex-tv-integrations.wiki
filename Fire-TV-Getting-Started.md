@@ -17,12 +17,11 @@ In your app's `build.gradle`:
 apply plugin: 'com.android.application'
 
 android {
-    compileSdkVersion 25
-    buildToolsVersion "23.0.3"
+    compileSdkVersion 26
     defaultConfig {
         applicationId "com.example.demoapp"
         minSdkVersion 17
-        targetSdkVersion 25
+        targetSdkVersion 26
         versionCode 1
         versionName "1.0"
     }
@@ -42,7 +41,7 @@ repositories {
 
 dependencies {
     implementation fileTree(include: ['*.jar'], dir: 'libs')
-    implementation 'com.android.support:appcompat-v7:25.1.0'
+    implementation 'com.android.support:appcompat-v7:26.1.0'
     implementation 'com.truex:TruexAdRenderer-tv:2.0.0'
 }
 ```
