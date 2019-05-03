@@ -1,4 +1,4 @@
-## Getting Started - Fire TV & Android TV Renderer
+## Getting Started - Fire TV & Android TV
 
 The first step is to fetch the latest version of the TruexAdRenderer. The easiest way to add the TruexAdRenderer is via Maven. The renderer will be maintained and distributed on Github.
 
