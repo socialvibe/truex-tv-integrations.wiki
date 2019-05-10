@@ -1,6 +1,6 @@
 ## Moved
 
-Please refer to the [Android TV & Fire TV Getting Started][firetv] guide.
+You will find the most up-to-date guide [here][firetv].
 
 [firetv]: https://github.com/socialvibe/truex-androidtv-integrations/wiki/Getting-Started
 
