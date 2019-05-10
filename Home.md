@@ -4,7 +4,7 @@
 
 Please refer to the [Android TV & Fire TV Getting Started][firetv] guide.
 
-> **Current Version**: `compile 'com.truex:TruexAdRenderer-tv:2.0.0'`
+> **Current Version**: `compile 'com.truex:TruexAdRenderer-tv:2.1.0'`
 
 
 [firetv]: https://github.com/socialvibe/truex-androidtv-integrations/wiki/Getting-Started
